@@ -1,0 +1,9 @@
+# Ignored directories
+.tmp/
+__pycache__/
+*.pyc
+
+# Environment and sensitive files
+.env
+credentials.json
+token.json
