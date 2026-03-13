@@ -113,7 +113,7 @@ def main():
     print("Enviando código para o GitHub...")
     run_command("git push -u origin main")
     
-    print(f"\\n✅ Sucesso! O código foi enviado para https://github.com/{username}/{repo_name}")
+    print(f"\\nSucesso! O código foi enviado para https://github.com/{username}/{repo_name}")
 
 if __name__ == "__main__":
     main()
